@@ -1,0 +1,11 @@
+[package]
+name = "acoustic-exposure-check"
+version = "0.1.0"
+edition = "2021"
+description = "Defensive acoustic typing exposure self test: keystroke segmentation and spectral feature extraction from WAV recordings"
+license = "MIT"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
